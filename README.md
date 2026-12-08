@@ -24,7 +24,6 @@ Here are some ideas to get you started:
 - ✨ My major is Software Developer
 - 🌱 I’m currently studying to become a Frontend Developer and maybe Fullstack Developer in the future
 - 📫 How to reach me: vu2872001@gmail.com
-- 😄 Pronouns: He/His
 - ⚡ Fun fact: I'm an Extrovert, which means i love to communicate with others. My hobby are just laying down eating snacks, watching TV and in my opinion nothing is better than a well-sleep after a hard-day.
 
 ---
@@ -53,7 +52,6 @@ Here are some ideas to get you started:
 ---
 
 <h3> 🔥 GitHub Stats 🔥 </h3>
-<img src="https://github-readme-stats.vercel.app/api?username=vu2872001&theme=radical&hide_border=false&include_all_commits=false&count_private=false"/><br/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vu2872001&theme=radical&hide_border=false"/><br/>
 <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vu2872001&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/> -->
 
